@@ -1,0 +1,38 @@
+HEALTHCARE READMISSION PROJECT
+STATISTICAL ANALYSIS REPORT
+================================================================================
+
+Test: T-Test
+Variable: Age vs Readmission
+Statistic: 5.6263
+P Value: 0.00000002
+Interpretation: Highly Significant
+
+Test: T-Test
+Variable: Length of Stay vs Readmission
+Statistic: 14.1136
+P Value: 0.00000000
+Interpretation: Highly Significant
+
+Test: T-Test
+Variable: Medication Count vs Readmission
+Statistic: 12.2690
+P Value: 0.00000000
+Interpretation: Highly Significant
+
+Test: Chi-Square
+Variable: Diagnosis Category vs Readmission
+Statistic: 95.5789
+P Value: 0.00000000
+Interpretation: Highly Significant
+
+Test: Chi-Square
+Variable: Gender vs Readmission
+Statistic: 1.2373
+P Value: 0.53868329
+Interpretation: Not Significant
+
+
+SUMMARY
+--------------------------------------------------------------------------------
+4 out of 5 tested factors showed statistically significant association with readmission.
